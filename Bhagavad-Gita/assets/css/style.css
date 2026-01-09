@@ -1,0 +1,81 @@
+:root{
+    --bs-primary: #ce7353ff;
+    --bs-primary-rgb:206, 115, 83, 1;
+    --bs-font-sans-serif:'crimson pro';
+}
+
+html,body{
+    scroll-behavior: smooth;
+}
+h1, h2, h3, h4, h5, h6,p,span{
+    font-family: var(--bs-font-sans-serif);
+}
+a{
+    text-decoration: none;  
+}
+ul{
+    list-style: none;
+}
+.py-90{
+    padding-bottom: 90px;
+    padding-top: 90px;
+}
+.banner{
+    background-image: url('../images/bhagavad-gita-21x9-2304x990.webp');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    width: 100%;
+    height: 750px;
+}
+.banner::before{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(255,255,255,0)0%,rgba(255,255,255,0.3)60%,rgba(255,255,255,0.3)80%,rgba(255,255,255,1)100%);
+    top: 0;
+    left: 0;
+}
+.image-round{
+    border-radius: 0px 25px 25px 0px;
+}
+.card-text{
+    font-size: 14px;
+}
+.color{
+    color:#ce7353ff;
+    border-color: #ce7353ff;
+}
+.bg-color{
+    background-color: #ce7353ff;
+}
+body {
+  background: #faf9f7;
+  font-family: Georgia, serif;
+}
+
+.chapter-box {
+  background: #f3efe9;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.verse-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.verse-grid button {
+  padding: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #e5e5e5;
+  background: #fff;
+  font-weight: 500;
+}
+
+.verse-grid button:hover {
+  background: #f3efe9;
+}

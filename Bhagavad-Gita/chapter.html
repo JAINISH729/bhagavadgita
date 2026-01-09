@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- https://github.com/vedicscriptures/bhagavad-gita-api?tab=readme-ov-file -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- bootstrap -->
+  <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+  <!-- bootstrap-icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <!-- custom css  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <!-- fonts -->
+  <link rel="stylesheet" href="./assets/css/fonts.css">
+    <title>Chapters</title>
+</head>
+<body>
+    <header>
+    <nav class="navbar navbar-expand navbar-light bg-light">
+      <div class="container">
+        <a class="navbar-brand pe-5 " href="./index.html">
+          <img src="./assets/images/bhagavad-gita.webp" alt="logo" height="30" width="25">
+          <span class="fw-bold  fs-4">Bhagavad Gita</span>
+        </a>
+        
+          <form class="d-flex align-items-center">
+            <a href="#" class=" text-black-50">
+              <i class="bi bi-search me-3"></i>
+            </a>
+            <a href="#" class=" text-black-50">
+              <i class="bi bi-moon me-3"></i>
+            </a>
+            <span class="me-3">EN</span>
+            <button class="btn bg-color text-white " type="submit">Sign in</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <div class="container my-4">
+  <div class="row">
+
+    <div class="col-lg-8">
+      <div class="chapter-box">
+        <h3 id="chapterTitle"></h3>
+        <p class="text" id="chapterInfo"></p>
+      </div>
+
+      <p id="chapterSummary" class="mt-4 fs-3"></p>
+    </div>
+
+    <div class="col-lg-4">
+      <img src="./assets/images/bg_arjuna_lanscape_v2.webp" class="img-fluid rounded mb-3">
+
+      <div class="d-flex justify-content-between mb-3">
+        <button class="btn btn-outline-secondary" onclick="prevChapter()">‹ Previous</button>
+        <button class="btn btn-outline-dark" onclick="nextChapter()">Next ›</button>
+      </div>
+
+      <h6 class="fw-bold mb-3">VERSES</h6>
+
+  <div id="verseButtons" class="verse-grid"></div>
+
+    </div>
+
+  </div>
+</div>
+    
+  </main>
+  <!-- footer  -->
+  <footer class="py-5 border border-top">
+    <div class="container">
+      <div class="row">
+      <div class="col-4">
+        <div class="d-flex">
+          <img src="./assets/images/bhagavad-gita.webp" width="25" height="30" alt="">
+          <h4 class="ps-2">Bhagavad Gita</h4>
+        </div>
+        <span class="text-black-50">
+          Ancient wisdom for modern life
+        </span>
+        <div class="d-flex text-black-50 gap-4 pt-3   ">
+          <i class="bi bi-facebook"></i>
+          <i class="bi bi-twitter-x"></i>
+          <i class="bi bi-github"></i>
+        </div>
+      </div>
+      <div class="col-2">
+        <h6>Quick Links</h6>
+        <ul class="ps-0 pt-2 text-black-50">
+          <li>
+            Mobile App
+          </li>
+          <li>
+            Gita AI
+          </li>
+          <li>
+            Quotes
+          </li>
+          <li>
+           Donate
+          </li>
+        </ul>
+      </div>
+      <div class="col-2">
+        <h6>Resources</h6>
+        <ul class="ps-0 pt-2 text-black-50">
+          <li>
+           About Gita
+          </li>
+          <li>
+          Characters
+          </li>
+          <li>
+          Acknowledgements
+          </li>
+          <li>
+         API
+          </li>
+        </ul>
+      </div>
+      <div class="col-2">
+        <h6>Legal & Contact</h6>
+        <ul class="ps-0 pt-2 text-black-50">
+          <li>
+           Privacy
+          </li>
+          <li>
+          Terms
+          </li>
+          <li>
+          Copyright
+          </li>
+          <li>
+          Contact Us
+          </li>
+        </ul>
+      </div>
+      <div class="border-top d-flex pt-5">
+      <div class="col-8">
+        <span class=" text-black-50">© 2025 Copyright: Ved Vyas Foundation. All rights reserved.</span>
+      </div>
+      <div class="col-3">
+        <img src="./assets/images/play_store.svg" alt="" width="110" height="50">
+        <img src="./assets/images/app_store.svg" alt="" width="110" height="50">
+      </div>
+      </div>
+      </div>
+    </div>
+  </footer>
+   <script src="./assets/js/script.js"></script>
+  <script src="./assets/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

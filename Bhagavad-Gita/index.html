@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- bootstrap -->
+  <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+  <!-- bootstrap-icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <!-- custom css  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <!-- fonts -->
+  <link rel="stylesheet" href="./assets/css/fonts.css">
+  <title>BHAGAVAD GITA</title>
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand navbar-light bg-light">
+      <div class="container">
+        <a class="navbar-brand pe-5 " href="./index.html">
+          <img src="./assets/images/bhagavad-gita.webp" alt="logo" height="30" width="25">
+          <span class="fw-bold  fs-4">Bhagavad Gita</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse ps-5" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item dropdown">
+              <a class="nav-link active " 
+                data-bs-toggle="dropdown" href="./chapter.html" target="_blank">
+                Chapters
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Quotes</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#">About Gita</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Gita AI</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Donate</a>
+            </li>
+          </ul>
+          <form class="d-flex align-items-center">
+            <a href="#" class=" text-black-50">
+              <i class="bi bi-search me-3"></i>
+            </a>
+            <a href="#" class=" text-black-50">
+              <i class="bi bi-moon me-3"></i>
+            </a>
+            <span class="me-3">EN</span>
+            <button class="btn bg-color text-white" type="submit">Sign in</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <!-- banner -->
+    <section>
+    <div class="banner"></div>
+    </section>
+    <!-- Explpore -->
+    <section>
+      <div class="container pt-5">
+        <div class="card col-8 mx-auto  text-center">
+          <div class="card-body">
+            <h5 class="card-title color">Shloka of the Day - BG 9.22</h5>
+            <p class="card-text">For those men who worship Me alone, thinking of no one else, for those ever-united, I
+              secure what they have <br> not already possessed and preserve what they already possess.</p>
+            <a href="#" class="btn color">Explore Daily Verse <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Chapters -->
+    <section class="chapters py-5">
+      <div class="container">
+        <div class="title mb-5">
+          <h2>Chapters</h2>
+        </div>
+        <div class="row text-secondary" id="chapters"></div>
+      </div>
+    </section>
+    <!-- Subscription -->
+    <section class="py-90">
+      <div class="container">
+        <div class="row">
+          <div class="col-6 border rounded-2 p-5">
+            <h2 class="fw-bolder ">Shloka of the Day</h2>
+            <p class="fs-5 pb-3">Have the eternal wisdom of the Gita delivered to your inbox <br> each morning</p>
+            <div class="input-group mb-4">
+              <span class="input-group-text"><i class="bi-person"></i></span>
+              <input type="text" class="form-control" aria-label="Dollar amount (with dot and two decimal places)">
+            </div>
+            <div class="input-group mb-4">
+              <span class="input-group-text"><i class="bi-envelope"></i></span>
+              <input type="email" class="form-control" aria-label="Dollar amount (with dot and two decimal places)">
+            </div>
+            <button class="px-5 mb-4 py-1 ms-3 fs-5 border-0 bg-color text-white rounded-3" style="width: 95%;">✨ Subscribe</button>
+            <span>
+            ✨ Join thousands of seekers on this spiritual journey
+            </span>
+          </div>
+          <div class="col-6">
+            <img src="./assets/images/bhagavad-gita-4x3-1024x768.webp" width="100%" alt="" class="image-round">
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- FAQ -->
+    <section class="py-90">
+      <div class="container">
+        <h2 class="fw-bolder mx-auto col-5 ps-4">Frequently Asked Questions</h2>
+        <p class="fs-5 align-items-center col-5 mx-auto">Everything you need to know about the Bhagavad Gita</p>
+      </div>
+      <div class="col-7 mx-auto">
+        <div class="accordion" id="accordionExample">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                aria-expanded="true" aria-controls="collapseOne">
+                What are the benefits of reading the Bhagavad Gita?
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                The Bhagavad Gita contains 18 chapters with a total of 700 verses (shlokas). It is part of the Indian
+                epic Mahabharata and presents a conversation between Lord Krishna and Arjuna on the battlefield of
+                Kurukshetra.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                Who wrote the Bhagavad Gita?
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                The Bhagavad Gita was composed by Sage Ved Vyasa as part of the Mahabharata. It records the sacred
+                dialogue between Lord Sri Krishna and Prince Arjuna before the great war at Kurukshetra</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                What are the benefits of reading the Bhagavad Gita?
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Reading the Bhagavad Gita provides guidance on life's most profound questions, teaches the paths of
+                karma yoga (action), bhakti yoga (devotion), and jnana yoga (knowledge), brings peace of mind, and helps
+                lead a purposeful life aligned with dharma (righteousness).</div>
+            </div>
+          </div>
+          
+        </div>
+    </section>
+  </main>
+  <!-- footer  -->
+  <footer class="py-5 border border-top">
+    <div class="container">
+      <div class="row">
+      <div class="col-4">
+        <div class="d-flex">
+          <img src="./assets/images/bhagavad-gita.webp" width="25" height="30" alt="">
+          <h4 class="ps-2">Bhagavad Gita</h4>
+        </div>
+        <span class="text-black-50">
+          Ancient wisdom for modern life
+        </span>
+        <div class="d-flex text-black-50 gap-4 pt-3   ">
+          <i class="bi bi-facebook"></i>
+          <i class="bi bi-twitter-x"></i>
+          <i class="bi bi-github"></i>
+        </div>
+      </div>
+      <div class="col-2">
+        <h6>Quick Links</h6>
+        <ul class="ps-0 pt-2 text-black-50">
+          <li>
+            Mobile App
+          </li>
+          <li>
+            Gita AI
+          </li>
+          <li>
+            Quotes
+          </li>
+          <li>
+           Donate
+          </li>
+        </ul>
+      </div>
+      <div class="col-2">
+        <h6>Resources</h6>
+        <ul class="ps-0 pt-2 text-black-50">
+          <li>
+           About Gita
+          </li>
+          <li>
+          Characters
+          </li>
+          <li>
+          Acknowledgements
+          </li>
+          <li>
+         API
+          </li>
+        </ul>
+      </div>
+      <div class="col-2">
+        <h6>Legal & Contact</h6>
+        <ul class="ps-0 pt-2 text-black-50">
+          <li>
+           Privacy
+          </li>
+          <li>
+          Terms
+          </li>
+          <li>
+          Copyright
+          </li>
+          <li>
+          Contact Us
+          </li>
+        </ul>
+      </div>
+      <div class="border-top d-flex pt-5">
+      <div class="col-8">
+        <span class=" text-black-50">© 2025 Copyright: Ved Vyas Foundation. All rights reserved.</span>
+      </div>
+      <div class="col-3">
+        <img src="./assets/images/play_store.svg" alt="" width="110" height="50">
+        <img src="./assets/images/app_store.svg" alt="" width="110" height="50">
+      </div>
+      </div>
+      </div>
+    </div>
+  </footer>
+  <script src="./assets/js/script.js"></script>
+  <script src="./assets/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
